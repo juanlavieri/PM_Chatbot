@@ -1,0 +1,15 @@
+# Versions match the Colab runtime recorded in sprint_report_chatbot.ipynb.
+gradio==4.29.0
+openai==1.25.1
+pandas
+matplotlib
+requests
+numpy<2
+# gradio 4.29.0 breaks with newer releases of these.
+fastapi==0.111.0
+starlette<0.38
+huggingface_hub<0.26
+httpx<0.28
+pydantic<2.8
+websockets<12
+pytest
