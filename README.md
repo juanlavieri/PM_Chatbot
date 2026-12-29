@@ -39,6 +39,8 @@ The chatbot is built using the openai API and the notebook is configured for use
 
 To run the project, simply open the notebook in google collaboratory and run the cells. The chatbot will be ready to use in no time.
 
+To run the tests locally: `pip install -r requirements-dev.txt && python -m pytest tests`.
+
 If you have any questions or feedback, please feel free to reach out. I would love to hear from you.
 
 Thank you for reading!
