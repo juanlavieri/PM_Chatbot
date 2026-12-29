@@ -21,6 +21,8 @@ This chatbot is designed to help project managers with their day-to-day tasks. I
 
 To use the chatbot, simply type your question into the chat window. The project is setup to be used from google collaboratory and you will need your own open AI keys.
 
+The notebook reads `OPEN_AI_TOKEN` and `PATH_TO_DATA` from Colab secrets. To get a public `gradio.live` link, also add a `CHATBOT_PASSWORD` secret: the link then asks for the username `pm-user` and that password. Without it the chatbot is only shown inside your own Colab session.
+
 
 ### **Examples**
 
